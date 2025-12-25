@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<div class="w-full h-full  bg-zinc-900 text-white p-10">
+    <div class="nav text-blue-500 mb-10">
+        <a href="/read">Read Users</a>
+    </div>
+    <form class=" flex flex-col gap-5" action="/edit/<%= User._id%>" method="post">
+        <h1 class="w-full text-3xl h-full bg-zinc-900  text-white">Edit user</h1>
+        <input type="text"  name="name" value="<%=User.name%>" class=" w-1/2  py-2 px-5 rounded-lg border-2 outline-none border-zinc-800 bg-transparent" placeholder="name">
+
+        <input type="text" name="email" value="<%=User.email%>" class="  w-1/2 py-2 px-5 rounded-lg border-2 outline-none border-zinc-800 bg-transparent" placeholder="email">
+
+        <input type="text" name="image" value="<%=User.image%>" class="w-1/2  py-2 px-5 rounded-lg border-2 outline-none border-zinc-800 bg-transparent" placeholder="image url">
+
+        <input type="submit"  class="w-30 py-2 px-5 rounded-lg bg-blue-500 outline-none  " value="Edit User">
+    </form>
+</div>
+</body>
+</html>
